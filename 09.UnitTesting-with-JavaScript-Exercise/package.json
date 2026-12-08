@@ -1,0 +1,17 @@
+{
+  "name": "09.unittesting-with-javascript-exercise",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Unit Testing with JavaScript - Exercise",
+  "main": "isOddOrEven.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "Diyan Apostolov",
+  "license": "ISC",
+  "dependencies": {
+    "chai": "^6.3.0",
+    "mocha": "^12.0.3"
+  }
+}
